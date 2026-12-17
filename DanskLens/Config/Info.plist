@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Camera is the whole app: this string is shown on first launch. -->
+	<key>NSCameraUsageDescription</key>
+	<string>DanskLens uses the camera to read Danish text on labels and signs and show the English translation on screen.</string>
+
+	<!-- Portrait only: every control sits in the one-handed thumb zone. -->
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+	</array>
+
+	<!-- Expose DanskLens_Master_Log.xlsx in Files ("On My iPhone > DanskLens"). -->
+	<key>UIFileSharingEnabled</key>
+	<true/>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<true/>
+
+	<!-- iCloud Drive folder. Replace the container id if you change the bundle id,
+	     and enable Signing & Capabilities > iCloud > iCloud Documents. -->
+	<key>NSUbiquitousContainers</key>
+	<dict>
+		<key>iCloud.com.example.DanskLens</key>
+		<dict>
+			<key>NSUbiquitousContainerIsDocumentScopePublic</key>
+			<true/>
+			<key>NSUbiquitousContainerName</key>
+			<string>DanskLens</string>
+			<key>NSUbiquitousContainerSupportedFolderLevels</key>
+			<string>Any</string>
+		</dict>
+	</dict>
+
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+</dict>
+</plist>
